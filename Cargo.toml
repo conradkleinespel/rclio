@@ -8,6 +8,6 @@ edition = "2018"
 
 [dependencies]
 ansi_term = "0.12"
-rpassword = { path = "../rpassword", version = "7.4" }
-rprompt = { path = "../rprompt", version = "2.2" }
-rtoolbox = { path = "../rtoolbox", version = "0.0" }
+rpassword = "7.4"
+rprompt = "2.2"
+rtoolbox = "0.0"
